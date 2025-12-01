@@ -11,19 +11,16 @@ import java.util.ArrayList;
  */
 public class MusicOrganizer {
     // An ArrayList for storing music tracks.
-    private ArrayList<Track> tracks;
+    private ArrayList<Track> tracks = new ArrayList<Track>();
     // A player for the music tracks.
-    private MusicPlayer player;
+    private MusicPlayer player = new MusicPlayer();
     // A reader that can read music files and load them as tracks.
-    private TrackReader reader;
+    private TrackReader reader = new TrackReader();
 
     /**
      * Create a music.MusicOrganizer
      */
     public MusicOrganizer() {
-        tracks = new ArrayList<Track>();
-        player = new MusicPlayer();
-        reader = new TrackReader();
         readLibrary("audio");
         System.out.println("Music library loaded. " + getNumberOfTracks() + " tracks.");
         System.out.println();
