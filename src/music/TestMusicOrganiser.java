@@ -6,12 +6,8 @@ public class TestMusicOrganiser {
 
         m.listAllTracks();
         System.out.println(m.getNumberOfTracks());
-        //music.Track t = new music.Track("");
-        m.stopPlaying();
-        m.playSample(9);
+        m.playTrack(7);
 
         //m.playTrack(1);
-
-
     }
 }
