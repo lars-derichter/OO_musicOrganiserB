@@ -1,3 +1,5 @@
+package music;
+
 import java.util.ArrayList;
 
 /**
@@ -16,7 +18,7 @@ public class MusicOrganizer {
     private TrackReader reader;
 
     /**
-     * Create a MusicOrganizer
+     * Create a music.MusicOrganizer
      */
     public MusicOrganizer() {
         tracks = new ArrayList<Track>();
@@ -88,7 +90,7 @@ public class MusicOrganizer {
      */
     public void listTrack(int index) {
         if (indexValid(index)) {
-            System.out.print("Track " + index + ": ");
+            System.out.print("music.Track " + index + ": ");
             Track track = tracks.get(index);
             System.out.println(track.getDetails());
         }
@@ -98,7 +100,7 @@ public class MusicOrganizer {
      * Show a list of all the tracks in the collection.
      */
     public void listAllTracks() {
-        System.out.println("Track listing: ");
+        System.out.println("music.Track listing: ");
         for (Track track : tracks) {
             System.out.println(track.getDetails());
         }

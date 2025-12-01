@@ -1,3 +1,5 @@
+package music;
+
 import java.io.File;
 import java.io.FilenameFilter;
 import java.util.ArrayList;
@@ -22,12 +24,12 @@ public class TrackReader {
      *
      * @param folder The folder to look for files.
      * @param suffix The suffix of the audio type.
-     * @return ArrayList of Track objects
+     * @return ArrayList of music.Track objects
      */
     public ArrayList<Track> readTracks(String folder, final String suffix) {
         final File[] audioFiles = readFilenamesInFolder(folder, suffix);
         final ArrayList<Track> tracks = new ArrayList<>();
-        // Put all the matching files into an array so that they can be added in the MusicOrganizer.
+        // Put all the matching files into an array so that they can be added in the music.MusicOrganizer.
         for (File file : audioFiles) {
             final Track trackDetails = decodeDetails(file, suffix);
             tracks.add(trackDetails);
@@ -60,7 +62,7 @@ public class TrackReader {
      *
      * @param file The track file.
      * @param suffix The suffix of the audio type.
-     * @return A Track containing the details.
+     * @return A music.Track containing the details.
      */
     private Track decodeDetails(File file, String suffix) {
         // The information needed.
