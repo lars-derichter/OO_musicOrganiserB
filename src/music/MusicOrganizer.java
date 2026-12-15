@@ -182,4 +182,17 @@ public class MusicOrganizer {
     }
   }
 
+  /**
+   * Plays all tracks by an Artist
+   */
+  public void playArtist(String artist) {
+    String artistClean = artist.replaceAll("[^A-Za-z]", "");
+    for (Track track : tracks) {
+      if (artistClean.equalsIgnoreCase(track.getArtist().replaceAll("[^A-Za-z]", ""))) {
+        System.out.println("Now playing: " + track.getDetails());
+        player.playSample(track.getFilename());
+      }
+    }
+  }
+
 }
