@@ -166,8 +166,17 @@ public class MusicOrganizer {
    * Plays all tracks in a random order
    */
   public void playAllTracksShuffled() {
+    // we nemen een kopie die we dooreen kunnen schudden,
+    // zo verandert de volgorde van tracks zelf niet
     ArrayList<Track> tempTracks = (ArrayList<Track>) tracks.clone();
     Collections.shuffle(tempTracks);
+    System.out.println("De volgende tracks worden gespeeld.\n");
+
+    for (Track track : tempTracks) {
+      // we moeten de index weten die het nummer normaal heeft in tracks, dus tracks.indexOf
+      System.out.println(tracks.indexOf(track) + ": " + track.getArtist() + " - " + track.getTitle());
+    }
+
     for (Track track : tempTracks) {
       player.playSample(track.getFilename());
     }

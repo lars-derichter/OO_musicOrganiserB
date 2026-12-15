@@ -11,7 +11,7 @@ public class Oefeningen {
     System.out.println("*** Oefening 2: playAllTracks");
     organizer.playAllTracks();
     System.out.println();
-    System.out.println("*** Oefening 3: playAllTracksShuffled");
+    System.out.println("*** Oefening 3/4: playAllTracksShuffled");
     organizer.playAllTracksShuffled();
   }
 }
