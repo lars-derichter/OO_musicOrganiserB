@@ -1,6 +1,7 @@
 package music;
 
 import java.util.ArrayList;
+import java.util.Collections;
 
 /**
  * A class to hold details of audio tracks.
@@ -157,6 +158,17 @@ public class MusicOrganizer {
   public void playAllTracks() {
     for (Track track : tracks) {
       System.out.println("Now playing: " + track.getDetails());
+      player.playSample(track.getFilename());
+    }
+  }
+
+  /**
+   * Plays all tracks in a random order
+   */
+  public void playAllTracksShuffled() {
+    ArrayList<Track> tempTracks = (ArrayList<Track>) tracks.clone();
+    Collections.shuffle(tempTracks);
+    for (Track track : tempTracks) {
       player.playSample(track.getFilename());
     }
   }
