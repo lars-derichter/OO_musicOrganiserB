@@ -37,7 +37,7 @@ public class MusicPlayer {
     public void playSample(String filename) {
         try {
             setupPlayer(filename);
-            player.play(500);
+            player.play(80);
         } catch (JavaLayerException e) {
             reportProblem(filename);
         } finally {
